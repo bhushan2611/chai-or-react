@@ -1,0 +1,30 @@
+why -
+    trend, build UI
+    easy to manage and used to create complex frontend
+    SPAj - single page Application
+
+Learn this first
+    threading in JavaScript(single)
+    execution context(global context)
+    DOM
+
+syllabus of react
+    state, UI manipulation, JSX
+    componant reusability(props)
+    hooks       
+
+
+start - 
+    open package.json
+        project name,version,dependancies-[web-vitals for performance checking])                     
+        scripts - to run project in react
+        to run project(use start script) - 
+        check for package.json in folder using 'dir'(windows) or 'ls'(Mac)
+        to run(execute) react app - npm run start
+        to build app - npm run build (react convert into JS)
+        THIS ABOVE COMMANDS ARE USE WHEN PROJECT USES (npx create-react-app appname)
+
+    but generally uses Vite@latest because it is less bulky that react
+    Command - npm create vite@latest
+
+
