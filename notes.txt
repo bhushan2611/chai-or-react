@@ -15,6 +15,9 @@ syllabus of react
 
 
 start - 
+    npx create-react-app projectName (it is very time consuming and bulky)
+    npm create vite@latest
+
     open package.json
         project name,version,dependancies-[web-vitals for performance checking])                     
         scripts - to run project in react
@@ -23,6 +26,14 @@ start -
         to run(execute) react app - npm run start
         to build app - npm run build (react convert into JS)
         THIS ABOVE COMMANDS ARE USE WHEN PROJECT USES (npx create-react-app appname)
+
+        linting process - shows the red wavy lines when error occured
+
+        'npm run start' to execute program react program
+        'npm run build' to build react program
+
+    use 'Vite' to make react Application
+        npm create vite@latest
 
     but generally uses Vite@latest because it is less bulky that react
     Command - npm create vite@latest
